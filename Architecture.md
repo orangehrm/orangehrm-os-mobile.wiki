@@ -11,4 +11,4 @@ Redux architecture revolves around a strict unidirectional data flow.
 * Containers updates Component with the new state and props
 * Component gets re-rendered if props are changed
 
-Thanks to [this article][https://itnext.io/scalable-redux-architecture-for-react-projects-with-redux-saga-and-typescript-f6afe1dece9b]
+Thanks to [[this article](https://itnext.io/scalable-redux-architecture-for-react-projects-with-redux-saga-and-typescript-f6afe1dece9b)]
