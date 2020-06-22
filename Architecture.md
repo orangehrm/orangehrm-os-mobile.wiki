@@ -12,7 +12,7 @@ Redux architecture revolves around a strict unidirectional data flow.
 
 Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react-projects-with-redux-saga-and-typescript-f6afe1dece9b)
 
-### Why Typescript 
+### Why Typescript
 * Code easier to understand
   * What arguments does it accept?
   * What value does it return?
@@ -20,3 +20,4 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
   * What does it do with these arguments and external data in order to produce the return value? 
 * Code easier and faster to implement
 * Code easier to refactor
+
