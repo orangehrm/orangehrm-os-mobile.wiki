@@ -21,3 +21,23 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
 * Code easier and faster to implement
 * Code easier to refactor
 
+### Project Dependencies 
+`  "dependencies": {
+    "@react-native-community/async-storage": "^1.11.0",
+    "@react-native-community/masked-view": "^0.1.10",
+    "@react-navigation/drawer": "^5.8.2",
+    "@react-navigation/native": "^5.5.0",
+    "@react-navigation/stack": "^5.5.1",
+    "native-base": "^2.13.12",
+    "react": "16.11.0",
+    "react-native": "0.62.2",
+    "react-native-gesture-handler": "^1.6.1",
+    "react-native-reanimated": "^1.9.0",
+    "react-native-safe-area-context": "^3.0.2",
+    "react-native-screens": "^2.8.0",
+    "react-native-vector-icons": "^6.6.0",
+    "react-redux": "^7.2.0",
+    "redux": "^4.0.5",
+    "redux-saga": "^1.1.3",
+    "reselect": "^4.0.0"
+  },`
