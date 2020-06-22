@@ -40,4 +40,4 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
     "redux": "^4.0.5",
     "redux-saga": "^1.1.3",
     "reselect": "^4.0.0"
-  },```
+  ```
