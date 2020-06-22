@@ -1,4 +1,10 @@
 ## Project Architecture
+### Why Typescript 
+* Code easier to understand
+> * What arguments does it accept?
+  * What value does it return?
+* Code easier and faster to implement
+* Code easier to refactor
 
 ### Unidirectional data flow 
 Redux architecture revolves around a strict unidirectional data flow.
