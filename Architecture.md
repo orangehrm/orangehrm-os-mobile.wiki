@@ -22,7 +22,7 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
 * Code easier to refactor
 
 ### Project Dependencies 
-`  "dependencies": {
+```  "dependencies": {
     "@react-native-community/async-storage": "^1.11.0",
     "@react-native-community/masked-view": "^0.1.10",
     "@react-navigation/drawer": "^5.8.2",
@@ -40,4 +40,4 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
     "redux": "^4.0.5",
     "redux-saga": "^1.1.3",
     "reselect": "^4.0.0"
-  },`
+  },```
