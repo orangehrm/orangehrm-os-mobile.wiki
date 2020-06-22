@@ -21,7 +21,7 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
 * Code easier and faster to implement
 * Code easier to refactor
 
-### Project Dependencies 
+### Dependencies 
 ```  "dependencies": {
     "@react-native-community/async-storage": "^1.11.0",
     "@react-native-community/masked-view": "^0.1.10",
@@ -41,3 +41,7 @@ Thanks to [this article](https://itnext.io/scalable-redux-architecture-for-react
     "redux-saga": "^1.1.3",
     "reselect": "^4.0.0"
   ```
+### Testing
+  * Jest for component testing 
+### CI/CD pipeline
+ * github action to build/test code 
