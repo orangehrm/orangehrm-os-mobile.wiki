@@ -1,8 +1,10 @@
 ## Project Architecture
 ### Why Typescript 
 * Code easier to understand
-> * What arguments does it accept?
+  * What arguments does it accept?
   * What value does it return?
+  * What external data does it require?
+  * What does it do with these arguments and external data in order to produce the return value? 
 * Code easier and faster to implement
 * Code easier to refactor
 
